@@ -128,6 +128,15 @@ This project demonstrates the ability to:
 - Building an interactive dashboard  
 
 ---
+## ▶️ How to Run
+
+Follow these steps to run the project locally:
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/aleynaozdogann/student-performance-mini-analysis.git
+cd student-performance-mini-analysis
+
 
 ## Author
 
